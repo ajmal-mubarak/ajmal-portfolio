@@ -1,4 +1,4 @@
-﻿/* CSS for Premium Animated Service Cards */
+/* CSS for Premium Animated Service Cards */
 
 /* Tighten general section vertical padding for a modern, compact layout */
 .ftco-section {
@@ -14,8 +14,8 @@
 /* Overriding and extending existing .services-1 class */
 .services-1 {
   position: relative !important;
-  background: rgba(255, 255, 255, 0.02) !important;
-  border: 1px solid rgba(255, 255, 255, 0.07) !important;
+  background: rgba(51, 7, 6, 0.25) !important;
+  border: 1px solid rgba(142, 6, 10, 0.22) !important;
   border-radius: 16px !important;
   padding: 30px 20px !important;
   display: flex !important;
@@ -27,16 +27,16 @@
   width: 100% !important;
   box-sizing: border-box !important;
   margin-bottom: 30px !important;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2) !important;
+  box-shadow: 0 10px 30px rgba(16, 4, 4, 0.5) !important;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
 }
 
 .services-1:hover {
-  background: rgba(255, 255, 255, 0.04) !important;
-  border-color: #10b981 !important;
+  background: rgba(51, 7, 6, 0.45) !important;
+  border-color: #D12A17 !important;
   transform: translateY(-8px) !important;
-  box-shadow: 0 15px 35px rgba(16, 185, 129, 0.12) !important;
+  box-shadow: 0 15px 35px rgba(142, 6, 10, 0.28) !important;
 }
 
 /* Icon watermark styles in background */
@@ -54,12 +54,12 @@
 
 .services-1 .icon i {
   font-size: 80px !important; /* Large background watermark size */
-  color: #10b981 !important;
+  color: #D12A17 !important;
   transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
 }
 
 .services-1:hover .icon i {
-  color: #10b981 !important;
+  color: #D12A17 !important;
   transform: scale(1.15) rotate(-10deg) !important;
   opacity: 0.08 !important; /* Slightly more visible on card hover */
 }
@@ -85,7 +85,7 @@
   display: block;
   width: 30px;
   height: 2px;
-  background: #10b981 !important;
+  background: #D12A17 !important;
   margin: 12px auto 0 !important;
   position: static !important;
   transition: width 0.3s ease !important;
@@ -97,7 +97,7 @@
 
 .services-1:hover .desc h3:after {
   width: 50px;
-  background: #10b981 !important;
+  background: #D12A17 !important;
 }
 
 /* Description Text */
@@ -119,8 +119,8 @@
   margin-bottom: 25px;
   position: relative;
   border-radius: 10px;
-  background: #0d0d0d;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: #100404;
+  border: 1px solid rgba(142, 6, 10, 0.2);
   overflow: hidden;
   box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
 }
@@ -131,14 +131,14 @@
 .anim-seo-google {
   width: 100%;
   height: 100%;
-  background: #0a0a0a;
+  background: #100404;
   display: flex;
   flex-direction: column;
   position: relative;
 }
 
 .browser-header {
-  background: #141414;
+  background: #1c0505;
   padding: 5px 8px;
   display: flex;
   align-items: center;
@@ -201,7 +201,7 @@
   color: #fff;
   white-space: nowrap;
   overflow: hidden;
-  border-right: 1.5px solid #10b981;
+  border-right: 1.5px solid #D12A17;
   display: inline-block;
   width: 0;
   animation: seo-typing 8s infinite steps(16, end), seo-blink 0.75s infinite;
@@ -213,7 +213,7 @@
   padding: 6px;
   overflow: hidden;
   position: relative;
-  background: #0a0a0a;
+  background: #100404;
 }
 
 .search-results-mock {
@@ -226,7 +226,7 @@
 }
 
 .result-card {
-  background: #121212;
+  background: #1b0505;
   border: 1px solid rgba(255, 255, 255, 0.03);
   border-radius: 4px;
   padding: 5px;
@@ -335,7 +335,7 @@
 
 @keyframes seo-blink {
   from, to { border-color: transparent }
-  50% { border-color: #10b981; }
+  50% { border-color: #D12A17; }
 }
 
 @keyframes seo-results-fade {
@@ -351,18 +351,18 @@
   0%, 25% {
     top: 48px;
     border-color: rgba(255, 255, 255, 0.03);
-    background: #121212;
+    background: #1b0505;
   }
   42%, 85% {
     top: 0px;
-    border-color: rgba(16, 185, 129, 0.35);
-    background: rgba(16, 185, 129, 0.03);
-    box-shadow: 0 3px 8px rgba(16, 185, 129, 0.1);
+    border-color: rgba(209, 42, 23, 0.5);
+    background: rgba(142, 6, 10, 0.14);
+    box-shadow: 0 3px 8px rgba(209, 42, 23, 0.2);
   }
   90%, 100% {
     top: 48px;
     border-color: rgba(255, 255, 255, 0.03);
-    background: #121212;
+    background: #1b0505;
     box-shadow: none;
   }
 }
@@ -385,9 +385,9 @@
     color: #888;
   }
   42%, 85% {
-    background: #10b981;
-    color: #000;
-    box-shadow: 0 0 4px rgba(16, 185, 129, 0.5);
+    background: #D12A17;
+    color: #fff;
+    box-shadow: 0 0 6px rgba(209, 42, 23, 0.55);
   }
   90%, 100% {
     background: rgba(255, 255, 255, 0.08);
@@ -402,14 +402,14 @@
 .anim-web-dev {
   width: 100%;
   height: 100%;
-  background: #0a0a0a;
+  background: #100404;
   display: flex;
   flex-direction: column;
   font-family: 'Consolas', 'Courier New', Courier, monospace;
 }
 
 .editor-header {
-  background: #141414;
+  background: #1c0505;
   padding: 5px 8px;
   display: flex;
   align-items: center;
@@ -459,7 +459,7 @@
   overflow: hidden;
   display: inline-block;
   width: 0;
-  border-right: 1.5px solid #10b981;
+  border-right: 1.5px solid #D12A17;
   vertical-align: bottom;
   animation: dev-typing 8s infinite steps(16, end);
 }
@@ -491,7 +491,7 @@
   width: 6.5px;
   height: 6.5px;
   border: 1px solid rgba(255, 255, 255, 0.15);
-  border-top-color: #10b981;
+  border-top-color: #D12A17;
   border-radius: 50%;
   animation: dev-spin 0.8s infinite linear;
 }
@@ -542,14 +542,14 @@
 .anim-web-app {
   width: 100%;
   height: 100%;
-  background: #0a0a0a;
+  background: #100404;
   display: flex;
   flex-direction: column;
   font-family: 'Poppins', sans-serif;
 }
 
 .dashboard-header {
-  background: #141414;
+  background: #1c0505;
   padding: 5px 8px;
   display: flex;
   align-items: center;
@@ -559,7 +559,7 @@
 }
 
 .dashboard-title {
-  color: #10b981;
+  color: #D12A17;
   font-size: 7.5px;
   font-weight: 500;
   letter-spacing: 0.5px;
@@ -581,7 +581,7 @@
 }
 
 .dash-card {
-  background: #121212;
+  background: #1b0505;
   border: 1px solid rgba(255, 255, 255, 0.03);
   border-radius: 4px;
   padding: 5px;
@@ -619,7 +619,7 @@
 
 .chart-bars .bar {
   width: 5px;
-  background: #10b981;
+  background: linear-gradient(to top, #8E060A, #D12A17);
   border-radius: 1.5px 1.5px 0 0;
   height: 0;
   transition: height 0.4s ease;
@@ -682,7 +682,7 @@
 .sync-icon {
   width: 6px;
   height: 6px;
-  color: #10b981;
+  color: #D12A17;
   animation: app-sync-rotate 1.5s infinite linear;
 }
 
@@ -733,7 +733,7 @@
   width: 100% !important;
   border-radius: 14px !important;
   border: 1px solid rgba(var(--skill-color), 0.12) !important;
-  background: rgba(10, 10, 18, 0.55) !important; /* Sleek dark glass background matching screenshot */
+  background: rgba(16, 4, 4, 0.72) !important; /* Sleek dark glass background matching theme */
   display: flex !important;
   flex-direction: column !important;
   padding: 18px 18px !important;
@@ -763,7 +763,7 @@
 .skill-card:hover,
 .skill-card.active {
   border-color: rgba(var(--skill-color), 0.45) !important;
-  background: rgba(10, 10, 18, 0.65) !important;
+  background: rgba(51, 7, 6, 0.65) !important;
   box-shadow: 0 8px 25px rgba(var(--skill-color), 0.18) !important;
   transform: translateY(-3px) !important;
 }
@@ -1018,10 +1018,10 @@
 .skills-terminal {
   width: 100%;
   height: 300px;
-  background: #09090b !important;
-  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  background: #100404 !important;
+  border: 1px solid rgba(142, 6, 10, 0.28) !important;
   border-radius: 12px !important;
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35) !important;
+  box-shadow: 0 15px 35px rgba(16, 4, 4, 0.55) !important;
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -1029,7 +1029,7 @@
 }
 
 .terminal-header {
-  background: #141416;
+  background: #1c0505;
   padding: 10px 14px;
   display: flex;
   align-items: center;
@@ -1065,7 +1065,7 @@
 }
 
 .term-prompt {
-  color: #10b981;
+  color: #D12A17;
   font-weight: bold;
 }
 
@@ -1094,7 +1094,7 @@
   display: inline-block;
   width: 6px;
   height: 12px;
-  background: #10b981;
+  background: #D12A17;
   margin-left: 2px;
   animation: term-blink 0.8s infinite;
 }

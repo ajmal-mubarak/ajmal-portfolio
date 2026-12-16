@@ -151,34 +151,80 @@
 
     /* ---- 2. TYPED TEXT EFFECT ---- */
     var typedEl = document.getElementById('hero-typed');
-    if (!typedEl) return;
+    if (typedEl) {
+        var phrases = [
+            'Web Apps',
+            'REST APIs',
+            'Beautiful UIs',
+            'Django Projects',
+            'React Interfaces',
+            'Full Stack Solutions'
+        ];
+        var pi = 0, ci = 0, deleting = false, pauseTimer = 0;
 
-    var phrases = [
-        'Web Apps',
-        'REST APIs',
-        'Beautiful UIs',
-        'Django Projects',
-        'React Interfaces',
-        'Full Stack Solutions'
-    ];
-    var pi = 0, ci = 0, deleting = false, pauseTimer = 0;
+        function typeLoop() {
+            var current = phrases[pi];
+            if (pauseTimer > 0) { pauseTimer--; setTimeout(typeLoop, 60); return; }
 
-    function typeLoop() {
-        var current = phrases[pi];
-        if (pauseTimer > 0) { pauseTimer--; setTimeout(typeLoop, 60); return; }
+            if (!deleting) {
+                typedEl.textContent = current.slice(0, ci + 1);
+                ci++;
+                if (ci === current.length) { deleting = true; pauseTimer = 28; }
+                setTimeout(typeLoop, 90);
+            } else {
+                typedEl.textContent = current.slice(0, ci - 1);
+                ci--;
+                if (ci === 0) { deleting = false; pi = (pi + 1) % phrases.length; pauseTimer = 10; }
+                setTimeout(typeLoop, 48);
+            }
+        }
+        setTimeout(typeLoop, 800);
+    }
 
-        if (!deleting) {
-            typedEl.textContent = current.slice(0, ci + 1);
-            ci++;
-            if (ci === current.length) { deleting = true; pauseTimer = 28; }
-            setTimeout(typeLoop, 90);
-        } else {
-            typedEl.textContent = current.slice(0, ci - 1);
-            ci--;
-            if (ci === 0) { deleting = false; pi = (pi + 1) % phrases.length; pauseTimer = 10; }
-            setTimeout(typeLoop, 48);
+    /* ---- 3. HERO PORTRAIT SWITCHER (4s interval + glitch transition effects) ---- */
+    var stage = document.getElementById('heroStage');
+    if (stage) {
+        var slideImgs = stage.querySelectorAll('.hero-slide-img');
+        var slideTexts = stage.querySelectorAll('.hero-slide-text');
+        var currentSlide = 0;
+        var totalSlides = slideImgs.length;
+        var switchTimer = null;
+
+        if (totalSlides > 1) {
+            setInterval(function () {
+                var prevSlide = currentSlide;
+                currentSlide = (currentSlide + 1) % totalSlides;
+
+                stage.classList.remove('is-switching');
+                void stage.offsetWidth;
+                stage.classList.add('is-switching');
+
+                slideImgs.forEach(function (img) {
+                    var idx = parseInt(img.getAttribute('data-slide'), 10);
+                    img.classList.remove('is-leaving');
+                    if (idx === prevSlide) {
+                        img.classList.remove('is-active');
+                        img.classList.add('is-leaving');
+                    } else if (idx === currentSlide) {
+                        img.classList.add('is-active');
+                    } else {
+                        img.classList.remove('is-active');
+                    }
+                });
+
+                slideTexts.forEach(function (txt) {
+                    txt.classList.toggle('is-active', parseInt(txt.getAttribute('data-slide'), 10) === currentSlide);
+                });
+
+                clearTimeout(switchTimer);
+                switchTimer = setTimeout(function () {
+                    stage.classList.remove('is-switching');
+                    slideImgs.forEach(function (img) {
+                        img.classList.remove('is-leaving');
+                    });
+                }, 950);
+            }, 4000);
         }
     }
-    setTimeout(typeLoop, 800);
 
 })();

@@ -1,7 +1,4 @@
 (function () {
-    // Only instantiate custom cursor on desktop resolutions
-    if (window.innerWidth < 992) return;
-
     var dot = document.getElementById('customCursorDot');
     var ring = document.getElementById('customCursorRing');
     if (!dot || !ring) return;
@@ -10,7 +7,20 @@
     var ringX = -100, ringY = -100;
     var isVisible = false;
 
+    function isDesktop() {
+        return window.innerWidth >= 992;
+    }
+
     document.addEventListener('mousemove', function (e) {
+        if (!isDesktop()) {
+            if (isVisible) {
+                dot.style.opacity = '0';
+                ring.style.opacity = '0';
+                isVisible = false;
+            }
+            return;
+        }
+
         mouseX = e.clientX;
         mouseY = e.clientY;
 
@@ -22,6 +32,14 @@
 
         dot.style.left = mouseX + 'px';
         dot.style.top = mouseY + 'px';
+    });
+
+    window.addEventListener('resize', function () {
+        if (!isDesktop() && isVisible) {
+            dot.style.opacity = '0';
+            ring.style.opacity = '0';
+            isVisible = false;
+        }
     });
 
     document.addEventListener('mouseleave', function () {
@@ -47,7 +65,7 @@
     animateRing();
 
     // Hover selector elements
-    var hoverSelector = 'a, h1, p, rm-card-side, about-avatar, .btn, h3, .services-1, .sr-only-fallback, h2, button, [role="button"], .proj-card, .proj-dot, .skill-pill, .hero-social-link, .proj-arrow';
+    var hoverSelector = 'a, h1, p, .btn, .btn-split-primary, .btn-split-outline, .btn-contact-submit, .contact-aside-link, h3, .services-1, .sr-only-fallback, h2, button, [role="button"], .proj-card, .proj-dot, .skill-pill, .hero-social-link, .proj-arrow';
 
     function bindHoverEvents() {
         var items = document.querySelectorAll(hoverSelector);

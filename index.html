@@ -447,229 +447,230 @@
 		</div>
 	</nav>
 	<!-- ===================== HERO SECTION ===================== -->
-	<section id="home-section" class="hero-pro">
+	<section id="home-section" class="hero-pro hero-split">
 		<!-- Animated Background Canvas -->
 		<canvas id="hero-canvas"></canvas>
 
-		<!-- Floating Orbs -->
+		<!-- Ambient Glows -->
 		<div class="hero-orb orb-1"></div>
 		<div class="hero-orb orb-2"></div>
-		<div class="hero-orb orb-3"></div>
 
-		<!-- Grid Lines Overlay -->
-		<div class="hero-grid"></div>
+		<div class="container hero-split-container">
+			<div class="row align-items-center hero-split-row">
 
-		<div class="container">
-			<div class="row align-items-center hero-main-row">
+				<!-- Left Column on Desktop / Bottom on Mobile: Intro, Title, Socials, CTAs, Stats Box -->
+				<div class="col-lg-6 order-2 order-lg-1 hero-split-left">
+					<p class="hero-hi">Hi I am</p>
+					<p class="hero-author">Ajmal Mubarak</p>
 
-				<!-- Left: Text Content -->
-				<div class="col-lg-6 hero-content">
-					<div class="hero-badge">
-						<span class="badge-dot"></span>
-						Available for Freelance
-					</div>
-
-					<p class="hero-greeting">Hello, I'm</p>
-					<h1 class="hero-name">Ajmal<br><span class="hero-name-accent">Mubarak</span><span
-							class="sr-only-fallback"> - Full Stack Web Developer &amp; Programmer</span></h1>
-
-					<div class="hero-typed-wrapper">
-						<span class="hero-typed-prefix">I build &nbsp;</span>
-						<span class="hero-typed" id="hero-typed"></span>
-						<span class="hero-cursor">|</span>
-					</div>
-
-					<p class="hero-desc">
-						Crafting modern, blazing-fast web experiences with clean code
-						and pixel-perfect design. Based in Kerala, India.
-					</p>
-
-					<div class="hero-actions">
-						<a href="#contact-section" class="btn-hero-primary">
-							<span>Hire Me</span>
-							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-								stroke-width="2.5">
-								<path d="M5 12h14M12 5l7 7-7 7" />
-							</svg>
-						</a>
-						<a href="#projects-section" class="btn-hero-outline">
-							View My Work
-						</a>
-					</div>
+					<h1 class="hero-role-title">
+						Python Full Stack<br><span>Developer</span>
+					</h1>
 
 					<!-- Social Links -->
-					<div class="hero-socials">
+					<div class="hero-socials hero-split-socials">
 						<a href="https://github.com/ajmal-mubarak" target="_blank" rel="noopener noreferrer"
-							class="hero-social-link" title="GitHub">
+							class="hero-social-link" title="GitHub" aria-label="GitHub">
 							<svg viewBox="0 0 24 24" fill="currentColor">
 								<path
 									d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
 							</svg>
 						</a>
 						<a href="https://linkedin.com/in/ajmal-mubarak" target="_blank" rel="noopener noreferrer"
-							class="hero-social-link" title="LinkedIn">
+							class="hero-social-link" title="LinkedIn" aria-label="LinkedIn">
 							<svg viewBox="0 0 24 24" fill="currentColor">
 								<path
 									d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
 							</svg>
 						</a>
 						<a href="https://x.com/ajmal_mubarak" target="_blank" rel="noopener noreferrer"
-							class="hero-social-link" title="X (Twitter)">
+							class="hero-social-link" title="X (Twitter)" aria-label="X">
 							<svg viewBox="0 0 24 24" fill="currentColor">
 								<path
 									d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
 							</svg>
 						</a>
 						<a href="https://wa.me/+919947893663" target="_blank" rel="noopener noreferrer"
-							class="hero-social-link" title="WhatsApp">
+							class="hero-social-link" title="WhatsApp" aria-label="WhatsApp">
 							<svg viewBox="0 0 24 24" fill="currentColor">
 								<path
 									d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
 							</svg>
 						</a>
 						<a href="https://instagram.com/_.ajmall.__" target="_blank" rel="noopener noreferrer"
-							class="hero-social-link" title="Instagram">
+							class="hero-social-link" title="Instagram" aria-label="Instagram">
 							<svg viewBox="0 0 24 24" fill="currentColor">
 								<path
 									d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
 							</svg>
 						</a>
 					</div>
-				</div>
 
-				<!-- Right: Code Window + Stats -->
-				<div class="col-lg-6 hero-right d-none d-lg-flex flex-column align-items-center justify-content-center">
-
-					<!-- Code Window -->
-					<div class="hero-code-window">
-						<div class="code-win-header">
-							<span class="code-dot dot-red"></span>
-							<span class="code-dot dot-yellow"></span>
-							<span class="code-dot dot-green"></span>
-							<span class="code-win-title">ajmal.py</span>
-						</div>
-						<div class="code-win-body">
-							<pre class="code-content"><span class="c-keyword">class</span> <span class="c-class">Developer</span>:
-    <span class="c-keyword">def</span> <span class="c-func">__init__</span>(<span class="c-param">self</span>):
-        <span class="c-param">self</span>.name   = <span class="c-str">"Ajmal Mubarak"</span>
-        <span class="c-param">self</span>.role   = <span class="c-str">"Full Stack Dev"</span>
-        <span class="c-param">self</span>.skills = [
-            <span class="c-str">"Python"</span>, <span class="c-str">"Django"</span>,
-            <span class="c-str">"React"</span>, <span class="c-str">"FastAPI"</span>,
-            <span class="c-str">"HTML"</span>, <span class="c-str">"CSS"</span>
-        ]
-
-    <span class="c-keyword">def</span> <span class="c-func">hire_me</span>(<span class="c-param">self</span>):
-        <span class="c-keyword">return</span> <span class="c-str">"Let's build something"</span>
-        <span class="c-str">   + " amazing together! 🚀"</span>
-
-<span class="c-comment"># Ready to work!</span>
-ajmal = <span class="c-class">Developer</span>()
-<span class="c-func">print</span>(ajmal.<span class="c-func">hire_me</span>())</pre>
-						</div>
+					<!-- Action Buttons -->
+					<div class="hero-actions hero-split-actions">
+						<a href="#contact-section" class="btn-split-primary">Hire Me</a>
+						<a href="cv/AjmalMubarak_CV.pdf" download="Ajmal_Mubarak_CV.pdf"
+							class="btn-split-outline">Download CV</a>
 					</div>
 
-					<!-- Floating Tech Badges -->
-					<div class="hero-tech-badges">
-						<span class="tech-badge tb-python">🐍 Python</span>
-						<span class="tech-badge tb-django">⚡ Django</span>
-						<span class="tech-badge tb-react">⚛️ React</span>
-						<span class="tech-badge tb-html">🌐 HTML/CSS</span>
-						<span class="tech-badge tb-api">🔗 REST API</span>
+					<!-- Stats Card -->
+					<div class="hero-stats-card">
+						<div class="hero-stats-card-item">
+							<span class="hsc-num">1+</span>
+							<span class="hsc-label">Experiences</span>
+						</div>
+						<div class="hero-stats-card-item">
+							<span class="hsc-num">9+</span>
+							<span class="hsc-label">Project done</span>
+						</div>
+						<div class="hero-stats-card-item">
+							<span class="hsc-num">9+</span>
+							<span class="hsc-label">Happy Clients</span>
+						</div>
+					</div>
+				</div>
+
+				<!-- Right Column on Desktop / Top on Mobile: Circular Backdrop + Portrait Cutout Switcher -->
+				<div
+					class="col-lg-6 order-1 order-lg-2 hero-split-right d-flex justify-content-center align-items-center">
+					<div class="hero-circle-stage" id="heroStage">
+						<div class="hero-circle-disc" aria-hidden="true"></div>
+
+						<!-- Mobile-only starburst & layered display text -->
+						<svg class="hero-mob-starburst d-lg-none" viewBox="0 0 200 200" aria-hidden="true">
+							<g fill="#D12A17">
+								<rect x="86" y="6" width="28" height="188" rx="4" />
+								<rect x="86" y="6" width="28" height="188" rx="4" transform="rotate(60 100 100)" />
+								<rect x="86" y="6" width="28" height="188" rx="4" transform="rotate(120 100 100)" />
+							</g>
+						</svg>
+						<div class="hero-mob-display hero-mob-display-back d-lg-none" aria-hidden="true">
+							<div class="hero-mob-text hero-slide-text is-active" data-slide="0">
+								<span>PYTHON FULL STACK</span>
+								<span>DEVELOPER</span>
+							</div>
+							<div class="hero-mob-text hero-slide-text hero-mob-text-name" data-slide="1">
+								<span>AJMAL</span>
+								<span>MUBARAK</span>
+							</div>
+						</div>
+
+						<div class="hero-circle-portrait-mask">
+							<img src="images/hero-ajmal.png" alt="Ajmal Mubarak - Python Full Stack Web Developer"
+								class="hero-circle-img hero-slide-img is-active" data-slide="0">
+							<img src="images/about-ajmal.png" alt="Ajmal Mubarak - Web Developer Portrait"
+								class="hero-circle-img hero-slide-img hero-slide-img-alt" data-slide="1">
+						</div>
+
+						<div class="hero-mob-display hero-mob-display-front d-lg-none" aria-hidden="true">
+							<div class="hero-mob-text hero-slide-text is-active" data-slide="0">
+								<span>PYTHON FULL STACK</span>
+								<span>DEVELOPER</span>
+							</div>
+							<div class="hero-mob-text hero-slide-text hero-mob-text-name" data-slide="1">
+								<span>AJMAL</span>
+								<span>MUBARAK</span>
+							</div>
+						</div>
 					</div>
 				</div>
 
 			</div>
 		</div>
-
-		<!-- Bottom Stats Bar -->
-		<div class="hero-stats-bar">
-			<div class="container">
-				<div class="row justify-content-center">
-					<div class="col-auto hero-stat">
-						<span class="stat-num">9+</span>
-						<span class="stat-label">Projects Done</span>
-					</div>
-					<div class="hero-stat-divider"></div>
-					<div class="col-auto hero-stat">
-						<span class="stat-num">1+</span>
-						<span class="stat-label">Years Freelancing</span>
-					</div>
-					<div class="hero-stat-divider"></div>
-					<div class="col-auto hero-stat">
-						<span class="stat-num">4+</span>
-						<span class="stat-label">Tech Stacks</span>
-					</div>
-					<div class="hero-stat-divider"></div>
-					<div class="col-auto hero-stat">
-						<span class="stat-num">100%</span>
-						<span class="stat-label">Passion</span>
-					</div>
-				</div>
-			</div>
-		</div>
-
-
 	</section>
 	<!-- =================== END HERO SECTION =================== -->
 
 
-	<section class="ftco-about ftco-section ftco-no-pb" id="about-section">
-		<div class="container">
-			<div class="row justify-content-center pb-3">
-				<div class="col-md-10 heading-section text-center ftco-animate">
-					<span class="big">About</span>
-					<h2 class="mb-4">About Me</h2>
-				</div>
-			</div>
-			<div class="row justify-content-center">
-				<!-- Avatar / Initials Card -->
-				<div class="col-md-3 col-lg-2 d-flex justify-content-center mb-4 mb-md-0 ftco-animate">
-					<div class="about-avatar-wrap">
-						<div class="about-avatar">
-							<span>AM</span>
-						</div>
-						<div class="about-avatar-rings"></div>
-					</div>
-				</div>
-				<!-- Info Column -->
-				<div class="col-md-9 col-lg-7 pl-lg-5 pb-5 ftco-animate">
-					<p class="about-lead">I'm Ajmal Mubarak, a professional Python Full Stack Web Developer based in
-						<strong>Iritty, Kannur, Kerala, India</strong>. I specialize in building modern, responsive, and
-						performance-optimized websites using clean code principles and state-of-the-art technologies.
-						With deep expertise in backend systems like Django and FastAPI, combined with intuitive
-						frontends built on React, I help clients translate complex business ideas into seamless digital
-						experiences. As a <strong>web developer in Iritty</strong> and a <strong>freelance web developer
-							in Kerala</strong>, I serve clients across Kannur, Thalassery, Vatakara, Kozhikode and all
-						of Kerala. My development workflow centers around visual excellence, semantic HTML structures,
-						technical SEO optimization, and database scalability, ensuring every site is both stunning and
-						highly search-engine friendly.
+	<section class="ftco-about ftco-section ftco-no-pb about-editorial" id="about-section">
+		<div class="about-checker-bg" aria-hidden="true"></div>
+		<img src="images/about-ajmal.png" alt="" class="about-mob-bg d-lg-none" aria-hidden="true">
+		<div class="container position-relative">
+			<div class="row align-items-center">
+				<!-- Left Info Column -->
+				<div class="col-lg-6 about-editorial-left ftco-animate">
+					<span class="about-hello">HELLO</span>
+					<h2 class="about-headline">I&rsquo;M <span>AJMAL MUBARAK</span></h2>
+					<p class="about-lead">
+						Python Full Stack Web Developer based in <strong>Iritty, Kannur, Kerala, India</strong>.
+						I craft fast, scalable, and SEO-friendly web experiences using <strong>Django</strong>,
+						<strong>FastAPI</strong>, <strong>React</strong>, and modern REST APIs &mdash; turning complex
+						ideas into clean, reliable digital products.
 					</p>
-					<address class="about-address"
-						style="font-style:normal;font-size:0.9rem;color:var(--color-subtext,#aaa);margin-top:0.5rem;">
-						<strong>Ajmal Mubarak</strong> &mdash; Web Developer &amp; Freelance Programmer<br>
-						Iritty, Kannur, Kerala, India &mdash; PIN 670706<br>
-						<a href="tel:+919947893663" style="color:inherit;">+91 99478 93663</a> &nbsp;|&nbsp;
-						<a href="mailto:mubarakajmal0@gmail.com" style="color:inherit;">mubarakajmal0@gmail.com</a>
-					</address>
-					<ul class="about-info mt-4 px-md-0 px-2">
-						<li class="d-flex"><span>Name:</span> <span>Ajmal Mubarak</span></li>
-						<li class="d-flex"><span>Date of birth:</span> <span>March 24, 2008</span></li>
-						<li class="d-flex"><span>Address:</span> <span>Iritty, Kannur, Kerala INDIA</span></li>
-						<li class="d-flex"><span>Pin code:</span> <span>670706</span></li>
-						<li class="d-flex"><span>Email:</span> <span><a href="#" class="obfuscated-email"
-									data-user="mubarakajmal0" data-domain="gmail.com">Contact Me</a></span></li>
-						<li class="d-flex"><span>Phone:</span> <span>+91 99478-93663</span></li>
-					</ul>
-					<div class="counter-wrap ftco-animate d-flex mt-md-3">
-						<div class="text">
-							<p class="mb-4">
-								<span class="number" data-number="9">0</span>
-								<span>Project complete</span>
-							</p>
-							<p><a href="cv/AjmalMubarak_CV.pdf" download="Ajmal_Mubarak_CV.pdf"
-									class="btn btn-primary py-3 px-3">Download CV</a></p>
+
+					<div class="about-stat-list">
+						<div class="about-stat-row">
+							<span class="about-stat-check" aria-hidden="true">
+								<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+									stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+									<polyline points="20 6 9 17 4 12"></polyline>
+								</svg>
+							</span>
+							<span class="about-stat-num">1+</span>
+							<span class="about-stat-label">Years Experience</span>
 						</div>
+						<div class="about-stat-row">
+							<span class="about-stat-check" aria-hidden="true">
+								<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+									stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+									<polyline points="20 6 9 17 4 12"></polyline>
+								</svg>
+							</span>
+							<span class="about-stat-num">9+</span>
+							<span class="about-stat-label">Completed Projects</span>
+						</div>
+						<div class="about-stat-row">
+							<span class="about-stat-check" aria-hidden="true">
+								<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+									stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+									<polyline points="20 6 9 17 4 12"></polyline>
+								</svg>
+							</span>
+							<span class="about-stat-num">9+</span>
+							<span class="about-stat-label">Happy Clients</span>
+						</div>
+					</div>
+
+					<div class="about-actions">
+						<a href="cv/AjmalMubarak_CV.pdf" download="Ajmal_Mubarak_CV.pdf" class="btn-hero-primary">
+							<span>Download CV</span>
+							<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+								stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+								<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+								<polyline points="7 10 12 15 17 10"></polyline>
+								<line x1="12" y1="15" x2="12" y2="3"></line>
+							</svg>
+						</a>
+						<a href="#contact-section" class="btn-hero-outline">Hire Me</a>
+					</div>
+
+					<address class="about-address mt-3 mb-0">
+						Iritty, Kannur, Kerala &mdash; 670706 &nbsp;|&nbsp;
+						<a href="tel:+919947893663">+91 99478 93663</a> &nbsp;|&nbsp;
+						<a href="#" class="obfuscated-email" data-user="mubarakajmal0" data-domain="gmail.com">Contact
+							Me</a>
+					</address>
+				</div>
+
+				<!-- Right Portrait Column (Desktop) -->
+				<div
+					class="col-lg-6 d-none d-lg-flex justify-content-center align-items-end about-editorial-right ftco-animate">
+					<div class="about-portrait-wrap">
+						<div class="about-portrait-glow" aria-hidden="true"></div>
+						<!-- Spark accent top-right -->
+						<svg class="about-doodle about-doodle-spark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+							<path d="M14 42 L26 14" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+							<path d="M26 48 L48 26" stroke="#D12A17" stroke-width="3" stroke-linecap="round" />
+							<path d="M34 54 L56 46" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+						</svg>
+						<!-- Wave accent bottom-right -->
+						<svg class="about-doodle about-doodle-wave" viewBox="0 0 90 48" fill="none" aria-hidden="true">
+							<path d="M6 20 Q22 6 38 20 T70 20 T86 16" stroke="#D12A17" stroke-width="2.5"
+								stroke-linecap="round" />
+							<path d="M10 34 Q26 20 42 34 T74 34" stroke="#ffffff" stroke-width="2"
+								stroke-linecap="round" opacity="0.85" />
+						</svg>
+						<img src="images/about-ajmal.png" alt="Ajmal Mubarak - Web Developer in Iritty, Kerala"
+							class="about-portrait-img">
 					</div>
 				</div>
 			</div>
@@ -690,9 +691,26 @@ ajmal = <span class="c-class">Developer</span>()
 
 			<!-- ====== TIMELINE ====== -->
 			<div class="tl-root" id="resume-timeline">
+				<svg class="tl-wave-svg" id="tlWaveSvg" aria-hidden="true">
+					<defs>
+						<linearGradient id="tlWaveGrad" x1="0" y1="0" x2="0" y2="1">
+							<stop offset="0%" stop-color="#D12A17" stop-opacity="0" />
+							<stop offset="12%" stop-color="#D12A17" stop-opacity="0.55" />
+							<stop offset="50%" stop-color="#8E060A" stop-opacity="0.65" />
+							<stop offset="88%" stop-color="#D12A17" stop-opacity="0.55" />
+							<stop offset="100%" stop-color="#D12A17" stop-opacity="0" />
+						</linearGradient>
+					</defs>
+					<path class="tl-wave-glow" id="tlWaveGlow" d="" />
+					<path class="tl-wave-path" id="tlWavePath" d="" />
+					<path class="tl-wave-active" id="tlWaveActive" d="" />
+				</svg>
+				<div class="tl-scroll-traveler" id="tlScrollDot" aria-hidden="true"></div>
 
-				<div class="tl-item">
-					<div class="tl-left"><div class="rm-node"></div></div>
+				<div class="tl-item tl-side-left">
+					<div class="tl-left">
+						<div class="rm-node"></div>
+					</div>
 					<div class="rm-card" data-tl-delay="0">
 						<span class="rm-date">2025 &ndash; 2026</span>
 						<h3>Python Fullstack</h3>
@@ -708,8 +726,10 @@ ajmal = <span class="c-class">Developer</span>()
 					</div>
 				</div>
 
-				<div class="tl-item">
-					<div class="tl-left"><div class="rm-node"></div></div>
+				<div class="tl-item tl-side-right">
+					<div class="tl-left">
+						<div class="rm-node"></div>
+					</div>
 					<div class="rm-card" data-tl-delay="150">
 						<span class="rm-date">2023 &ndash; 2025</span>
 						<h3>+2 Higher Secondary</h3>
@@ -723,8 +743,10 @@ ajmal = <span class="c-class">Developer</span>()
 					</div>
 				</div>
 
-				<div class="tl-item">
-					<div class="tl-left"><div class="rm-node"></div></div>
+				<div class="tl-item tl-side-left">
+					<div class="tl-left">
+						<div class="rm-node"></div>
+					</div>
 					<div class="rm-card" data-tl-delay="300">
 						<span class="rm-date">2022 &ndash; 2023</span>
 						<h3>10th Standard</h3>
@@ -1425,8 +1447,8 @@ ajmal = <span class="c-class">Developer</span>()
 				<div class="proj-track-outer">
 					<div class="proj-track" id="projTrack">
 
-						<a href="https://cyashinterior.com/" target="_blank" rel="noopener noreferrer"
-							class="proj-card" aria-label="Cyash Interior Solutions">
+						<a href="https://cyashinterior.com/" target="_blank" rel="noopener noreferrer" class="proj-card"
+							aria-label="Cyash Interior Solutions">
 							<div class="proj-card-img-wrap">
 								<img src="images/project-cyash.png" alt="Cyash Interior Solutions by Ajmal Mubarak"
 									class="proj-card-img" loading="lazy">
@@ -1435,7 +1457,8 @@ ajmal = <span class="c-class">Developer</span>()
 							<div class="proj-card-body">
 								<span class="proj-card-category">Interior &amp; Architecture</span>
 								<h3 class="proj-card-title">Cyash Interior Solutions</h3>
-								<p class="proj-card-desc">An end-to-end luxury interior solutions and contracting platform showcasing portfolio designs, turnkey partitions, and client inquiries.</p>
+								<p class="proj-card-desc">An end-to-end luxury interior solutions and contracting
+									platform showcasing portfolio designs, turnkey partitions, and client inquiries.</p>
 								<div class="proj-card-arrow">
 									<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
 										stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -1446,17 +1469,19 @@ ajmal = <span class="c-class">Developer</span>()
 							</div>
 						</a>
 
-						<a href="https://www.vater.qa/" target="_blank" rel="noopener noreferrer"
-							class="proj-card" aria-label="Vater Interior &amp; Fit-Out Qatar">
+						<a href="https://www.vater.qa/" target="_blank" rel="noopener noreferrer" class="proj-card"
+							aria-label="Vater Interior &amp; Fit-Out Qatar">
 							<div class="proj-card-img-wrap">
-								<img src="images/project-vater.png" alt="Vater Interior and Fit-Out Qatar by Ajmal Mubarak"
-									class="proj-card-img" loading="lazy">
+								<img src="images/project-vater.png"
+									alt="Vater Interior and Fit-Out Qatar by Ajmal Mubarak" class="proj-card-img"
+									loading="lazy">
 								<div class="proj-card-img-overlay"></div>
 							</div>
 							<div class="proj-card-body">
 								<span class="proj-card-category">Commercial &amp; Fit-Out</span>
 								<h3 class="proj-card-title">Vater Qatar</h3>
-								<p class="proj-card-desc">A specialized architectural fit-out and joinery platform in Qatar delivering turnkey solutions, parquet flooring, ceilings, and cladding.</p>
+								<p class="proj-card-desc">A specialized architectural fit-out and joinery platform in
+									Qatar delivering turnkey solutions, parquet flooring, ceilings, and cladding.</p>
 								<div class="proj-card-arrow">
 									<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
 										stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -1470,14 +1495,16 @@ ajmal = <span class="c-class">Developer</span>()
 						<a href="https://cornerstone-construct.vercel.app/" target="_blank" rel="noopener noreferrer"
 							class="proj-card" aria-label="Terrestrial Contracting W.L.L.">
 							<div class="proj-card-img-wrap">
-								<img src="images/project-terrestrial.png" alt="Terrestrial Contracting W.L.L. Qatar by Ajmal Mubarak"
-									class="proj-card-img" loading="lazy">
+								<img src="images/project-terrestrial.png"
+									alt="Terrestrial Contracting W.L.L. Qatar by Ajmal Mubarak" class="proj-card-img"
+									loading="lazy">
 								<div class="proj-card-img-overlay"></div>
 							</div>
 							<div class="proj-card-body">
 								<span class="proj-card-category">Engineering &amp; Construction</span>
 								<h3 class="proj-card-title">Terrestrial Contracting</h3>
-								<p class="proj-card-desc">Qatar's trusted civil construction partner platform for Grade-A turnkey MEP systems, hotel fit-outs, and quotation requests.</p>
+								<p class="proj-card-desc">Qatar's trusted civil construction partner platform for
+									Grade-A turnkey MEP systems, hotel fit-outs, and quotation requests.</p>
 								<div class="proj-card-arrow">
 									<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
 										stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -1491,14 +1518,16 @@ ajmal = <span class="c-class">Developer</span>()
 						<a href="https://wrapzoid.vercel.app/" target="_blank" rel="noopener noreferrer"
 							class="proj-card" aria-label="Wrapzoid Haute Salons">
 							<div class="proj-card-img-wrap">
-								<img src="images/project-wrapzoid.png" alt="Wrapzoid Haute Salons Platform by Ajmal Mubarak"
-									class="proj-card-img" loading="lazy">
+								<img src="images/project-wrapzoid.png"
+									alt="Wrapzoid Haute Salons Platform by Ajmal Mubarak" class="proj-card-img"
+									loading="lazy">
 								<div class="proj-card-img-overlay"></div>
 							</div>
 							<div class="proj-card-body">
 								<span class="proj-card-category">Beauty &amp; Booking Platform</span>
 								<h3 class="proj-card-title">Wrapzoid Haute Salons</h3>
-								<p class="proj-card-desc">A premium beauty and wellness appointment marketplace with service booking, curated boutique shopping, and salon partner onboarding.</p>
+								<p class="proj-card-desc">A premium beauty and wellness appointment marketplace with
+									service booking, curated boutique shopping, and salon partner onboarding.</p>
 								<div class="proj-card-arrow">
 									<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
 										stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -1519,7 +1548,52 @@ ajmal = <span class="c-class">Developer</span>()
 							<div class="proj-card-body">
 								<span class="proj-card-category">Healthcare &amp; Telehealth</span>
 								<h3 class="proj-card-title">meetAdr Hospital Network</h3>
-								<p class="proj-card-desc">An accredited healthcare network connecting patients with doctors across top hospitals with instant filters, availability, and scheduling.</p>
+								<p class="proj-card-desc">An accredited healthcare network connecting patients with
+									doctors across top hospitals with instant filters, availability, and scheduling.</p>
+								<div class="proj-card-arrow">
+									<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+										stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+										<line x1="7" y1="17" x2="17" y2="7" />
+										<polyline points="10 7 17 7 17 14" />
+									</svg>
+								</div>
+							</div>
+						</a>
+
+						<a href="https://ruwaa-chi.vercel.app/" target="_blank" rel="noopener noreferrer"
+							class="proj-card" aria-label="Ruwaa Artistry">
+							<div class="proj-card-img-wrap">
+								<img src="images/project-ruwaa.jpg" alt="Ruwaa Artistry Website by Ajmal Mubarak"
+									class="proj-card-img" loading="lazy">
+								<div class="proj-card-img-overlay"></div>
+							</div>
+							<div class="proj-card-body">
+								<span class="proj-card-category">Calligraphy &amp; Bespoke Art</span>
+								<h3 class="proj-card-title">Ruwaa Artistry</h3>
+								<p class="proj-card-desc">A luxury Arabic and English calligraphy studio platform
+									showcasing bespoke creations, brand collaborations, and live artistic bookings.</p>
+								<div class="proj-card-arrow">
+									<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+										stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+										<line x1="7" y1="17" x2="17" y2="7" />
+										<polyline points="10 7 17 7 17 14" />
+									</svg>
+								</div>
+							</div>
+						</a>
+
+						<a href="https://oxfordadventure.vercel.app/" target="_blank" rel="noopener noreferrer"
+							class="proj-card" aria-label="Oxford Adventure">
+							<div class="proj-card-img-wrap">
+								<img src="images/project-oxford.jpg" alt="Oxford Adventure Website by Ajmal Mubarak"
+									class="proj-card-img" loading="lazy">
+								<div class="proj-card-img-overlay"></div>
+							</div>
+							<div class="proj-card-body">
+								<span class="proj-card-category">Luxury Travel &amp; Tourism</span>
+								<h3 class="proj-card-title">Oxford Adventure</h3>
+								<p class="proj-card-desc">A curated luxury travel and Qatar desert tourism platform
+									featuring bespoke tour packages, concierge experiences, and instant bookings.</p>
 								<div class="proj-card-arrow">
 									<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
 										stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -1641,31 +1715,75 @@ ajmal = <span class="c-class">Developer</span>()
 				</div>
 			</div>
 
-			<div class="row no-gutters block-9">
-				<div class="col-md-6 order-md-last d-flex">
-					<form action="#" class="bg-light p-4 p-md-5 contact-form">
-						<div class="form-group">
-							<input type="text" class="form-control" placeholder="Your Name">
+			<div class="row no-gutters block-9 justify-content-center">
+				<div class="col-lg-10">
+					<div class="contact-split-card row no-gutters">
+						<div class="col-lg-5 contact-split-aside p-4 p-md-5 d-flex flex-column justify-content-between">
+							<div>
+								<h3 class="contact-aside-title">Let&rsquo;s build something great.</h3>
+								<p class="contact-aside-desc">Open for freelance projects, full-stack web apps, REST
+									APIs, and custom digital solutions.</p>
+							</div>
+							<div class="contact-aside-links mt-4">
+								<a href="https://wa.me/919947893663" target="_blank" rel="noopener noreferrer"
+									class="contact-aside-link">
+									<span class="icon-whatsapp"></span>
+									<span>WhatsApp Chat</span>
+								</a>
+								<a href="tel:+919947893663" class="contact-aside-link">
+									<span class="icon-phone2"></span>
+									<span>+91 99478 93663</span>
+								</a>
+								<a href="#" class="contact-aside-link obfuscated-email" data-user="mubarakajmal0"
+									data-domain="gmail.com">
+									<span class="icon-paper-plane"></span>
+									<span class="text">Contact Me</span>
+								</a>
+							</div>
 						</div>
-						<div class="form-group">
-							<input type="text" class="form-control" placeholder="Your Email">
+						<div class="col-lg-7 contact-split-main p-4 p-md-5">
+							<form action="#" class="contact-form contact-form-card">
+								<h3 class="contact-form-title">Send a Message</h3>
+								<div class="row">
+									<div class="col-md-6">
+										<div class="form-group">
+											<label class="contact-label" for="contactName">Name</label>
+											<input id="contactName" type="text" class="form-control"
+												placeholder="Your Name">
+										</div>
+									</div>
+									<div class="col-md-6">
+										<div class="form-group">
+											<label class="contact-label" for="contactEmail">Email</label>
+											<input id="contactEmail" type="email" class="form-control"
+												placeholder="Your Email">
+										</div>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="contact-label" for="contactSubject">Subject</label>
+									<input id="contactSubject" type="text" class="form-control"
+										placeholder="Project inquiry, freelance work...">
+								</div>
+								<div class="form-group">
+									<label class="contact-label" for="contactMessage">Message</label>
+									<textarea name="" id="contactMessage" cols="30" rows="5" class="form-control"
+										placeholder="Tell me about your project..."></textarea>
+								</div>
+								<div class="form-group mb-0 pt-2 text-right">
+									<button type="submit" class="btn btn-primary btn-contact-submit py-3 px-5">
+										<span>Send Message</span>
+										<svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+											stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+											stroke-linejoin="round" aria-hidden="true">
+											<line x1="22" y1="2" x2="11" y2="13"></line>
+											<polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+										</svg>
+									</button>
+								</div>
+							</form>
 						</div>
-						<div class="form-group">
-							<input type="text" class="form-control" placeholder="Subject">
-						</div>
-						<div class="form-group">
-							<textarea name="" id="" cols="30" rows="7" class="form-control"
-								placeholder="Message"></textarea>
-						</div>
-						<div class="form-group">
-							<input type="submit" value="Send Message" class="btn btn-primary py-3 px-5">
-						</div>
-					</form>
-
-				</div>
-
-				<div class="col-md-6 d-flex">
-					<div class="img contact-about-img-bg"></div>
+					</div>
 				</div>
 			</div>
 		</div>
@@ -1755,7 +1873,7 @@ ajmal = <span class="c-class">Developer</span>()
 	<div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px">
 			<circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
 			<circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
-				stroke="#F96D00" />
+				stroke="#D12A17" />
 		</svg></div>
 
 
@@ -1782,11 +1900,11 @@ ajmal = <span class="c-class">Developer</span>()
 
 	<!-- Entity Summary Block - Visible to crawlers, styled subtly for users -->
 	<section id="entity-summary" aria-label="Ajmal Mubarak - Web Developer Summary"
-		style="background:#0a0a0f;border-top:1px solid #1e1e2e;padding:32px 0;">
+		style="background:#100404;border-top:1px solid rgba(142, 6, 10, 0.3);padding:32px 0;">
 		<div class="container">
 			<div style="max-width:800px;margin:0 auto;text-align:center;">
-				<p style="color:#6b7280;font-size:13px;line-height:1.8;margin:0;">
-					<strong style="color:#a855f7;">Ajmal Mubarak</strong> is a Python Full Stack Web Developer and
+				<p style="color:#9a7b7b;font-size:13px;line-height:1.8;margin:0;">
+					<strong style="color:#D12A17;">Ajmal Mubarak</strong> is a Python Full Stack Web Developer and
 					freelance programmer based in
 					<strong>Iritty, Kannur, Kerala, India</strong> (PIN: 670706).
 					He is the web developer from Iritty Kerala &mdash; not to be confused with other people sharing the
@@ -1794,56 +1912,150 @@ ajmal = <span class="c-class">Developer</span>()
 					Ajmal specializes in Python, Django, FastAPI, React, REST APIs, and SEO optimization.
 					Searching for a <strong>web developer near me in Iritty</strong> or <strong>web developer Kannur
 						Kerala</strong>?
-					Contact Ajmal Mubarak: <a href="tel:+919947893663" style="color:#a855f7;">+91 99478 93663</a>
+					Contact Ajmal Mubarak: <a href="tel:+919947893663" style="color:#D12A17;">+91 99478 93663</a>
 					&middot;
-					<a href="https://wa.me/919947893663" style="color:#a855f7;">WhatsApp</a> &middot;
-					<a href="mailto:mubarakajmal0@gmail.com" style="color:#a855f7;">mubarakajmal0@gmail.com</a>
+					<a href="https://wa.me/919947893663" style="color:#D12A17;">WhatsApp</a> &middot;
+					<a href="mailto:mubarakajmal0@gmail.com" style="color:#D12A17;">mubarakajmal0@gmail.com</a>
 				</p>
-				<address style="font-style:normal;color:#4b5563;font-size:12px;margin-top:8px;">
+				<address style="font-style:normal;color:#6e4f4f;font-size:12px;margin-top:8px;">
 					&copy; 2026 <strong>Ajmal Mubarak</strong> &middot; Web Developer &middot; Iritty, Kannur, Kerala
 					670706,
 					India
 				</address>
 			</div>
 		</div>
-		<!-- Custom Premium Cursor Follower -->
-		<div class="custom-cursor-dot" id="customCursorDot"></div>
-		<div class="custom-cursor-ring" id="customCursorRing"></div>
-		<script src="js/customcursor.js"></script>
-		<!-- Roadmap: card fade-in + SVG wavy snake path -->
-		<script>
-			(function () {
-				/* ---- 1. Fade-in cards on scroll ---- */
-				var cards = document.querySelectorAll('#resume-timeline .rm-card');
-				if (cards.length) {
-					var cardObs = new IntersectionObserver(function (entries) {
-						entries.forEach(function (e) {
-							if (e.isIntersecting) {
-								var el = e.target;
-								var delay = parseInt(el.getAttribute('data-tl-delay') || '0', 10);
-								setTimeout(function () { el.classList.add('rm-visible'); }, delay);
-								cardObs.unobserve(el);
-							}
-						});
-					}, { threshold: 0.15 });
-					cards.forEach(function (c) { cardObs.observe(c); });
+	</section>
+	<!-- Custom Premium Cursor Follower -->
+	<div class="custom-cursor-dot" id="customCursorDot"></div>
+	<div class="custom-cursor-ring" id="customCursorRing"></div>
+	<script src="js/customcursor.js"></script>
+	<!-- Roadmap: card fade-in + SVG wavy snake path -->
+	<script>
+		(function () {
+			/* ---- 1. Fade-in cards on scroll ---- */
+			var cards = document.querySelectorAll('#resume-timeline .rm-card');
+			if (cards.length) {
+				var cardObs = new IntersectionObserver(function (entries) {
+					entries.forEach(function (e) {
+						if (e.isIntersecting) {
+							var el = e.target;
+							var delay = parseInt(el.getAttribute('data-tl-delay') || '0', 10);
+							setTimeout(function () { el.classList.add('rm-visible'); }, delay);
+							cardObs.unobserve(el);
+						}
+					});
+				}, { threshold: 0.15 });
+				cards.forEach(function (c) { cardObs.observe(c); });
+			}
+
+			/* ---- 2. Node pop on scroll ---- */
+			var nodes = document.querySelectorAll('#resume-timeline .rm-node');
+			if (nodes.length) {
+				var nodeObs = new IntersectionObserver(function (entries) {
+					entries.forEach(function (e) {
+						if (e.isIntersecting) {
+							e.target.style.animation = 'rmNodePop 0.45s cubic-bezier(0.34,1.56,0.64,1) forwards';
+							nodeObs.unobserve(e.target);
+						}
+					});
+				}, { threshold: 0.5 });
+				nodes.forEach(function (n) { nodeObs.observe(n); });
+			}
+			/* ---- 3. Curved SVG wavy path + scroll-following white dot ---- */
+			var totalPathLen = 0;
+			var pathTicks = false;
+
+			function updateScrollDot() {
+				pathTicks = false;
+				var root = document.getElementById('resume-timeline');
+				var path = document.getElementById('tlWavePath');
+				var activePath = document.getElementById('tlWaveActive');
+				var dot = document.getElementById('tlScrollDot');
+				if (!root || !path || !dot || !totalPathLen) return;
+
+				var rect = root.getBoundingClientRect();
+				var triggerY = window.innerHeight * 0.55;
+				var progress = (triggerY - rect.top) / Math.max(rect.height, 1);
+				progress = Math.max(0, Math.min(1, progress));
+
+				var dist = progress * totalPathLen;
+				var pt = path.getPointAtLength(dist);
+				dot.style.left = pt.x.toFixed(1) + 'px';
+				dot.style.top = pt.y.toFixed(1) + 'px';
+				dot.style.opacity = '1';
+				if (activePath) {
+					activePath.style.strokeDashoffset = (totalPathLen * (1 - progress)).toFixed(1);
+				}
+			}
+
+			function buildWavePath() {
+				var root = document.getElementById('resume-timeline');
+				var svg = document.getElementById('tlWaveSvg');
+				var path = document.getElementById('tlWavePath');
+				var activePath = document.getElementById('tlWaveActive');
+				var glow = document.getElementById('tlWaveGlow');
+				if (!root || !svg || !path || !nodes.length) return;
+
+				var rootRect = root.getBoundingClientRect();
+				var pts = [];
+				nodes.forEach(function (n) {
+					var r = n.getBoundingClientRect();
+					pts.push({
+						x: r.left - rootRect.left + r.width / 2,
+						y: r.top - rootRect.top + r.height / 2
+					});
+				});
+				if (!pts.length) return;
+
+				var amp = window.innerWidth >= 768 ? 26 : (window.innerWidth <= 480 ? 14 : 18);
+				var d = 'M ' + (pts[0].x + amp * 0.45).toFixed(1) + ' ' + Math.max(0, pts[0].y - 28).toFixed(1) +
+					' Q ' + (pts[0].x + amp * 0.25).toFixed(1) + ' ' + (pts[0].y - 12).toFixed(1) +
+					', ' + pts[0].x.toFixed(1) + ' ' + pts[0].y.toFixed(1);
+
+				for (var i = 0; i < pts.length - 1; i++) {
+					var p0 = pts[i];
+					var p1 = pts[i + 1];
+					var dy = p1.y - p0.y;
+					var dir = (i % 2 === 0) ? -1 : 1;
+					var cp1x = p0.x + dir * amp;
+					var cp1y = p0.y + dy * 0.35;
+					var cp2x = p1.x + dir * amp;
+					var cp2y = p0.y + dy * 0.65;
+					d += ' C ' + cp1x.toFixed(1) + ' ' + cp1y.toFixed(1) +
+						', ' + cp2x.toFixed(1) + ' ' + cp2y.toFixed(1) +
+						', ' + p1.x.toFixed(1) + ' ' + p1.y.toFixed(1);
 				}
 
-				/* ---- 2. Node pop on scroll ---- */
-				var nodes = document.querySelectorAll('#resume-timeline .rm-node');
-				if (nodes.length) {
-					var nodeObs = new IntersectionObserver(function (entries) {
-						entries.forEach(function (e) {
-							if (e.isIntersecting) {
-								e.target.style.animation = 'rmNodePop 0.45s cubic-bezier(0.34,1.56,0.64,1) forwards';
-								nodeObs.unobserve(e.target);
-							}
-						});
-					}, { threshold: 0.5 });
-					nodes.forEach(function (n) { nodeObs.observe(n); });
+				var last = pts[pts.length - 1];
+				var endDir = ((pts.length - 1) % 2 === 0) ? -1 : 1;
+				d += ' Q ' + (last.x + endDir * amp * 0.25).toFixed(1) + ' ' + (last.y + 12).toFixed(1) +
+					', ' + (last.x + endDir * amp * 0.45).toFixed(1) + ' ' + (last.y + 28).toFixed(1);
+
+				path.setAttribute('d', d);
+				if (glow) glow.setAttribute('d', d);
+				if (activePath) activePath.setAttribute('d', d);
+
+				totalPathLen = path.getTotalLength();
+				if (activePath) {
+					activePath.style.strokeDasharray = totalPathLen.toFixed(1);
 				}
-			})();
-		</script>
+				updateScrollDot();
+			}
+
+			buildWavePath();
+			window.addEventListener('scroll', function () {
+				if (!pathTicks) {
+					pathTicks = true;
+					requestAnimationFrame(updateScrollDot);
+				}
+			}, { passive: true });
+			window.addEventListener('resize', buildWavePath);
+			window.addEventListener('load', buildWavePath);
+			if (document.fonts && document.fonts.ready) {
+				document.fonts.ready.then(buildWavePath);
+			}
+		})();
+	</script>
 </body>
 
 </html>

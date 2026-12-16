@@ -53,8 +53,8 @@
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(51, 7, 6, 0.25);
+    border: 1px solid rgba(142, 6, 10, 0.22);
     border-radius: 50px;
     padding: 10px 22px 10px 14px;
     white-space: nowrap;
@@ -65,8 +65,8 @@
 }
 
 .skill-pill:hover {
-    background: rgba(16, 185, 129, 0.08);
-    border-color: rgba(16, 185, 129, 0.35);
+    background: rgba(142, 6, 10, 0.2);
+    border-color: rgba(209, 42, 23, 0.55);
     transform: scale(1.05);
 }
 

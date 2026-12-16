@@ -1,3 +1,8 @@
+.custom-cursor-dot,
+.custom-cursor-ring {
+    display: none;
+}
+
 /* Custom cursor styling (Desktop only) */
 @media (min-width: 992px) {
 
@@ -12,12 +17,17 @@
     .proj-dot,
     .skill-pill,
     .hero-social-link,
-    .proj-arrow {
+    .proj-arrow,
+    .btn-split-primary,
+    .btn-split-outline,
+    .btn-contact-submit,
+    .contact-aside-link {
         cursor: none !important;
     }
 
     .custom-cursor-dot,
     .custom-cursor-ring {
+        display: block;
         position: fixed;
         top: 0;
         left: 0;
@@ -32,14 +42,14 @@
     .custom-cursor-dot {
         width: 16px;
         height: 16px;
-        background-color: #10b981;
-        /* Matches green theme */
+        background-color: #D12A17;
+        /* Matches dark red neon theme */
     }
 
     .custom-cursor-ring {
         width: 46px;
         height: 46px;
-        border: 1px solid rgba(16, 185, 129, 0.35);
+        border: 1px solid rgba(209, 42, 23, 0.45);
         background-color: transparent;
     }
 
